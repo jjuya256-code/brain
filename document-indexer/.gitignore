@@ -1,3 +1,6 @@
 *.sqlite*
 *.db
 __pycache__/
+model.onnx
+tokenizer.json
+models/
